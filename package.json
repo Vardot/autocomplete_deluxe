@@ -30,14 +30,13 @@
     "generate-reports": "generate-reports"
   },
   "dependencies": {
-    "@cucumber/cucumber": "^10.0.1",
+    "@cucumber/cucumber": "^12",
     "@cucumber/pretty-formatter": "^1.0.0",
     "playwright": "^1.60.0",
     "tsx": "^4.22.1",
-    "webship-js": "^2.0.0"
+    "webship-js": "^2.0.16"
   },
   "resolutions": {
-    "@cucumber/cucumber": "10.0.1",
     "@cucumber/pretty-formatter": "1.0.0",
     "playwright": "1.60.0"
   },
